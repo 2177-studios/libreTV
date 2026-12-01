@@ -1,0 +1,6 @@
+{
+  "name": "LibreTV",
+  "description": "Lecteur TV en direct donnant accès à des milliers de chaînes gratuites du monde entier (IPTV / HLS), avec filtres par pays et catégorie, favoris, recherche et playlists personnalisées.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
